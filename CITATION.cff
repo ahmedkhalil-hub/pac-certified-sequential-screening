@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "PAC-Certified Sequential Three-Way Decisions for Active Feature Acquisition: Calibrated Masked-Input Ensembles for Autism and Depression Screening (code)"
+authors:
+  - family-names: Abbas
+    given-names: Ahmed Khalil
+    affiliation: "Department of Computer Science, Institute of Science, Banaras Hindu University"
+    orcid: "https://orcid.org/0009-0002-8143-3475"
+  - family-names: Chaurasia
+    given-names: Sachchida Nand
+    affiliation: "Department of Computer Science, Institute of Science, Banaras Hindu University"
+    orcid: "https://orcid.org/0000-0002-0635-0808"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/ahmedkhalil-hub/pac-certified-sequential-screening"
+keywords:
+  - autism screening
+  - depression screening
+  - distribution-free risk control
+  - active feature acquisition
+  - three-way decisions

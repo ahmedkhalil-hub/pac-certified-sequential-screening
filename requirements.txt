@@ -1,0 +1,12 @@
+scikit-learn==1.8.0
+xgboost
+lightgbm
+optuna
+catboost
+shap
+pyreadstat
+kagglehub
+numpy
+pandas
+scipy
+matplotlib

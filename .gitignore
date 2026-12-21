@@ -1,0 +1,12 @@
+# data are public but not redistributed
+00_raw_data/
+03_Clean_Data/
+*.xpt
+*.XPT
+*.sav
+*.parquet
+*.npz
+04_Models/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
